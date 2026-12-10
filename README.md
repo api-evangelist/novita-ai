@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Novita AI is an AI inference cloud offering serverless LLM, image, video, and audio generation APIs alongside on-demand GPU rentals and serverless GPU endpoints. Hosts open-source models with both native and OpenAI-compatible chat surfaces, plus an agent sandbox and MCP server for tool-using agents.
+Novita AI provides a comprehensive AI inference platform delivering serverless large language model (LLM), image, video, and audio generation APIs. It offers on-demand GPU rentals, serverless GPU endpoints, and an agent sandbox for tool‑using agents. The service hosts open‑source models with native and OpenAI‑compatible interfaces, enabling developers to integrate advanced AI capabilities quickly and cost‑effectively across a range of applications.
 
 **Areas:** Artificial Intelligence · LLM · Inference · GPU · OpenAI-Compatible · Image Generation · Video Generation · Audio · Embeddings · Sandbox · MCP · A2A
 
@@ -105,7 +105,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Novita Ai Agentic Access](https://apis.io/agentic-access/novita-ai/novita-ai-agentic-access/)
+- [Novita AI Agentic Access](https://apis.io/agentic-access/novita-ai/novita-ai-agentic-access/)
 
 #### Collections (2)
 
@@ -114,35 +114,44 @@ Postman and Open Collection request collections.
 - [Novita API](https://apis.io/collections/novita-ai/open-novita-ai/)
 - [Novita Openai API](https://apis.io/collections/novita-ai/open-novita-ai-openai-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Novita AI Openai Api Phrasing Overlay](https://apis.io/overlays/novita-ai/novita-ai-openai-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Novita AI — asyncapi rules](https://apis.io/rules/novita-ai/novita-ai-asyncapi-spectral-rules/)
+- [Novita AI API Rules](https://apis.io/rules/novita-ai/novita-ai-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Novita Ai Domain Security](https://apis.io/security/novita-ai/novita-ai-domain-security/)
+- [Novita AI Authentication](https://apis.io/security/novita-ai/novita-ai-authentication/)
+- [Novita AI Domain Security](https://apis.io/security/novita-ai/novita-ai-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Novita Ai Plans Pricing](https://apis.io/plans/novita-ai/novita-ai-plans-pricing/)
+- [Novita AI Plans Pricing](https://apis.io/plans/novita-ai/novita-ai-plans-pricing/)
+- [Novita AI Price Estimates](https://apis.io/plans/novita-ai/novita-ai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Novita Ai Rate Limits](https://apis.io/rate-limits/novita-ai/novita-ai-rate-limits/)
+- [Novita AI Rate Limits](https://apis.io/rate-limits/novita-ai/novita-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Novita Ai Finops](https://apis.io/finops/novita-ai/novita-ai-finops/)
+- [Novita AI Finops](https://apis.io/finops/novita-ai/novita-ai-finops/)
 
 ## Where to find this API
 
@@ -150,8 +159,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://novita.ai/)
 - [Documentation](https://novita.ai/docs/)
+- [Getting started](https://docs.novita.ai/guides/llm-api)
 - [API reference](https://novita.ai/docs/api-reference/api-reference-overview)
 - [Pricing](https://novita.ai/pricing)
+- [Changelog](https://docs.novita.ai/changelog/08-12-26-security-advisory)
 - [Blog](https://novita.ai/blog)
 - [Terms of service](https://novita.ai/legal/terms-of-service)
 - [Privacy policy](https://novita.ai/legal/privacy-policy)
@@ -160,18 +171,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 49.7 |
+| Contract quality | 56.4 |
 | Contract governance | 11.4 |
-| Operational transparency | 15.8 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 59.5 |
-| Access clarity | 50.0 |
+| Access clarity | 83.0 |
 
-**Agent readiness 35.3** — agent-ready
+**Agent readiness 48.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -179,25 +190,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | near-conformant (partial credit) |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | half (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.2** — AI & Biometrics
+**Regulatory alignment 12.7** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/novita-ai/](https://apis.io/providers/novita-ai/).
 
